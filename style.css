@@ -36,18 +36,25 @@ a{
     background-color: rgb(2, 27, 49);
     align-items: center;
 }
-.header.logo{
+.header .logo{
     color: rgb(243, 246, 248);
-    font-size: large;
+    font-size: 50px;
+    font-weight:900;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
 
 }
-.nav{
+.nav ul{
     display: flex;
     color: rgb(240, 248, 255);
     justify-content:center;
     gap: 30px;
     list-style: none;
     padding:0;
+    margin:0;
+    font-weight:800;
+    font-size:large;
+    font-family: 'Times New Roman', Times, serif;
 
 }
 .hero.section{
