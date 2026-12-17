@@ -303,6 +303,32 @@ color:#ecece8;
         grid-template-columns: 1fr;
     }
 }
+.contact-details {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+.vertical-line {
+    width: 2px;
+    height: 100px;
+    background-color: #dff707;
+}
+.social-icons p {
+    margin: 12px 0;
+}
+@media (max-width: 768px) {
+    .contact-details {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .vertical-line {
+        width: 100px;
+        height: 2px;
+    }
+}
+
 .footer {
     background-color: rgb(2, 27, 49);
     color: #f0f8ff;
