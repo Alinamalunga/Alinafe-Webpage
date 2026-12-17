@@ -112,6 +112,47 @@ a{
     border-radius: 20px;
     text-decoration: none;
 }
+.about.heading,
+.skills.heading,
+.project.header,
+.contact.header{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 12px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #f0f8ff;
+}
+.about.heading > span,
+.skills.heading > span,
+.project.header > span,
+.contact.header > span{
+    display: flex;
+    width: 80px;
+    height: 4px;
+    margin: 0;
+    align-items: center;
+    background: #f1e317;
+
+}
+.about.heading > h2,
+.skills.heading > h2,
+.project.header > h2,
+.contact.header > h2{
+    margin: 0;
+    font-size: 20px;
+    font-weight: 400;
+    color: hsl(143, 17%, 91%);
+    text-align: center;
+}    
+.about.heading > p,
+.project.header > p,
+.contact.header > p{
+    flex-basis: 100%;
+    margin: 8px 0 0;
+}
 .about.heading{
     font-size: 24px;
     font-weight: 800;
@@ -186,6 +227,7 @@ a{
 color:#ecece8;
     font-size: 50px;
     font-weight:800;
+    text-align: center;
 }
 .project.header p{
     color:#ecece8;
@@ -235,7 +277,7 @@ color:#ecece8;
 }
 .contact.header p{
   font-size: 20px ;
-    color: hsl(0, 14%, 95%); 
+    color: hsl(140, 5%, 75%); 
     text-align:center;
     text-align: center;
     
